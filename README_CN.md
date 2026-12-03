@@ -1,8 +1,3 @@
-## LakiBeam1H / 1H Pro（新增）
-
-1H 系列请使用独立入口 `ros2 launch lakibeam1 lakibeam1h.launch.py`，默认同时发布 scan/pcd。
-[编译、网络、参数和验证说明](docs/LAKIBEAM1H.md)。下文原有入口继续用于 LakiBeam1/S/L。
-
 [README](<https://github.com/RichbeamTechnology/Lakibeam_ROS2_Driver/blob/main/README.md>) - English Version of the readme
 
 # 1 关于此驱动

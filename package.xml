@@ -3,34 +3,21 @@
 <package format="3">
   <name>lakibeam1</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>ROS 2 drivers for LakiBeam1/S/L and receive-only LakiBeam1H / 1H Pro.</description>
   <maintainer email="randy@todo.todo">randy</maintainer>
-  <license>TODO: License declaration</license>
-
+  <license>MIT</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
-
   <depend>rclcpp</depend>
-
-  <depend>rclpy</depend>
+  <depend>rcl_interfaces</depend>
   <depend>sensor_msgs</depend>
-  <depend>visualization_msgs</depend>
-  <depend>diagnostic_updater</depend>
-  <depend>dynamic_reconfigure</depend>
-  <depend>message_generation</depend>
-  <depend>tf</depend>
-  <depend>tf2</depend>
-  
-
-
-
-  <exec_depend>pcl_conversions</exec_depend>
-  <exec_depend>pcl</exec_depend>
-  <exec_depend>message_runtime</exec_depend>
-
-
-  <test_depend>ament_lint_auto</test_depend>
-  <test_depend>ament_lint_common</test_depend>
-
+  <depend>std_msgs</depend>
+  <build_depend>libcurl-dev</build_depend>
+  <exec_depend>libcurl</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <test_depend>rclpy</test_depend>
+  <test_depend>python3</test_depend>
   <export>
     <build_type>ament_cmake</build_type>
   </export>

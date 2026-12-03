@@ -1,3 +1,10 @@
+## LakiBeam1H / 1H Pro support
+
+Use `ros2 launch lakibeam1 lakibeam1h.launch.py` for the independent receive-only 1H driver.
+It publishes LaserScan and PointCloud2 together, decodes 2 mm units, and preserves sector angles.
+See the [build, network and validation guide](docs/LAKIBEAM1H.md).
+The original LakiBeam1/S/L executable and launch files remain unchanged.
+
 [中文版本使用说明](<https://github.com/RichbeamTechnology/Lakibeam_ROS2_Driver/blob/main/README_CN.md>)
 
 # 1 About the Driver
